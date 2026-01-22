@@ -1,0 +1,12 @@
+@import "tailwindcss";
+
+.no-scrollbar::-webkit-scrollbar {
+  width: 4px;
+}
+.no-scrollbar::-webkit-scrollbar-track {
+  background: transparent;
+}
+.no-scrollbar::-webkit-scrollbar-thumb {
+
+  border-radius: 9999px;
+}
